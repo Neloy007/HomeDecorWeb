@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Home Decor | Luxury Curtains & Sofas</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- FONT AWESOME -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+
+<nav>
+
+    <div class="logo">
+
+        <h1>
+            <i class="fas fa-couch"></i>
+            Home Decor
+        </h1>
+
+    </div>
+
+    <div class="lang-switch">
+
+        <div id="lang-en" class="lang-btn active">
+            🇬🇧 English
+        </div>
+
+        <div id="lang-ar" class="lang-btn">
+            🇸🇦 العربية
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<section class="hero" id="hero">
+
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+
+        <h2 class="en-only">
+            Restyle Your Home
+            <span class="glow-text">
+                From Old To Extraordinary
+            </span>
+        </h2>
+
+        <h2 class="ar-only">
+            جدد منزلك
+            <span class="glow-text">
+                من القديم إلى الفخامة
+            </span>
+        </h2>
+
+        <p class="en-only">
+            Premium sofa reupholstery, luxury curtains,
+            custom furniture and complete interior transformation.
+        </p>
+
+        <p class="ar-only">
+            إعادة تنجيد الأرائك، ستائر فاخرة،
+            وتجديد داخلي متكامل لمنزلك.
+        </p>
+
+        <button id="exploreBtn" class="btn btn-glow">
+
+            <span class="en-only">
+                Explore Collection →
+            </span>
+
+            <span class="ar-only">
+                استكشف المجموعة ←
+            </span>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<section id="products">
+
+    <h2 class="en-only">
+        ✨ Our Collection
+    </h2>
+
+    <h2 class="ar-only">
+        ✨ مجموعتنا
+    </h2>
+
+    <!-- CATEGORY FILTER -->
+
+    <div class="filter-bar">
+
+        <div
+            class="filter-btn active"
+            data-cat="all"
+        >
+            All
+        </div>
+
+        <div
+            class="filter-btn"
+            data-cat="sofa"
+        >
+            Sofas
+        </div>
+
+        <div
+            class="filter-btn"
+            data-cat="chair"
+        >
+            Chairs
+        </div>
+
+        <div
+            class="filter-btn"
+            data-cat="curtain"
+        >
+            Curtains
+        </div>
+
+    </div>
+
+    <!-- SEAT FILTER -->
+
+    <div
+        id="seatFilterGroup"
+        class="seat-group"
+    >
+
+        <span
+            class="seat-filter active"
+            data-seat="all"
+        >
+            All Seats
+        </span>
+
+        <span
+            class="seat-filter"
+            data-seat="1"
+        >
+            1-Seater
+        </span>
+
+        <span
+            class="seat-filter"
+            data-seat="2"
+        >
+            2-Seater
+        </span>
+
+        <span
+            class="seat-filter"
+            data-seat="3"
+        >
+            3-Seater
+        </span>
+
+        <span
+            class="seat-filter"
+            data-seat="5"
+        >
+            5-Seat Set
+        </span>
+
+        <span
+            class="seat-filter"
+            data-seat="7"
+        >
+            7-Seat Set
+        </span>
+
+        <span
+            class="seat-filter"
+            data-seat="9"
+        >
+            9-Seat Set
+        </span>
+
+    </div>
+
+    <!-- PRODUCTS GRID -->
+
+    <div
+        id="productsGrid"
+        class="grid-products"
+    ></div>
+
+</section>
+
+
+
+<section id="services-detail">
+
+    <div class="glass-card" style="padding:2rem;">
+
+        <h2 class="en-only">
+            🛠️ Professional Reupholstery & Restyling
+        </h2>
+
+        <h2 class="ar-only">
+            🛠️ إعادة تنجيد وتشكيل احترافية
+        </h2>
+
+        <div class="service-item">
+
+            <h3>
+                <i class="fas fa-soap"></i>
+
+                <span class="en-only">
+                    Sofa Re-covering
+                </span>
+
+                <span class="ar-only">
+                    إعادة تغطية الأريكة
+                </span>
+            </h3>
+
+            <p class="en-only">
+                Change fabric/leather, fix cushions — from $180
+            </p>
+
+            <p class="ar-only">
+                تغيير القماش/الجلد — ابتداءً من 180 دولار
+            </p>
+
+        </div>
+
+        <div class="service-item">
+
+            <h3>
+                <i class="fas fa-curtain"></i>
+
+                <span class="en-only">
+                    Curtain Alteration
+                </span>
+
+                <span class="ar-only">
+                    تعديل الستائر
+                </span>
+            </h3>
+
+            <p class="en-only">
+                Hemming, new linings — from $45/pair
+            </p>
+
+            <p class="ar-only">
+                تطويل أو تقصير — من 45 دولار للزوج
+            </p>
+
+        </div>
+
+        <div class="service-item">
+
+            <h3>
+                <i class="fas fa-palette"></i>
+
+                <span class="en-only">
+                    Custom Style Design
+                </span>
+
+                <span class="ar-only">
+                    تصميم مخصص
+                </span>
+            </h3>
+
+            <p class="en-only">
+                Home visit & measure, Consultation $50
+            </p>
+
+            <p class="ar-only">
+                زيارة منزل وأخذ المقاسات، الاستشارة 50 دولار
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="contact-location">
+
+    <div class="grid-cards">
+
+        <div class="glass-card" style="padding:1.5rem;">
+
+            <i class="fas fa-map-marker-alt fa-2x"></i>
+
+            <h3 class="en-only">
+                📍 Showroom
+            </h3>
+
+            <h3 class="ar-only">
+                📍 صالة العرض
+            </h3>
+
+            <p>
+                123 Design District,
+                Downtown, Dubai, UAE
+            </p>
+
+            <p class="en-only">
+                Open: Sat-Thu 10am–9pm
+            </p>
+
+            <p class="ar-only">
+                السبت - الخميس 10ص-9م
+            </p>
+
+        </div>
+
+        <div class="glass-card" style="padding:1.5rem;">
+
+            <i class="fas fa-phone-alt fa-2x"></i>
+
+            <h3 class="en-only">
+                📞 Contact & Support
+            </h3>
+
+            <h3 class="ar-only">
+                📞 الاتصال والدعم
+            </h3>
+
+            <p>
+                +971 4 123 4567
+            </p>
+
+            <p>
+                hello@homedecor.ae
+            </p>
+
+            <p>
+                <i class="fab fa-whatsapp"></i>
+                WhatsApp: +971 50 987 6543
+            </p>
+
+        </div>
+
+        <div class="glass-card" style="padding:1.5rem;">
+
+            <i class="fas fa-clock fa-2x"></i>
+
+            <h3 class="en-only">
+                Service Rates
+            </h3>
+
+            <h3 class="ar-only">
+                أسعار الخدمات
+            </h3>
+
+            <p class="en-only">
+                Alteration from $45 |
+                Free measure for orders > $300
+            </p>
+
+            <p class="ar-only">
+                التعديل من 45 دولار |
+                قياس مجاني للطلبات فوق 300 دولار
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="booking">
+
+    <div
+        class="glass-card"
+        style="padding:2rem; max-width:700px; margin:auto;"
+    >
+
+        <h2 class="en-only">
+            📋 Request a Quote
+        </h2>
+
+        <h2 class="ar-only">
+            📋 اطلب عرض سعر
+        </h2>
+
+        <form id="serviceForm">
+
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="customerEmail"
+                placeholder="Email Address"
+                required
+            >
+
+            <textarea
+                id="details"
+                rows="5"
+                placeholder="Order Details"
+                required
+            ></textarea>
+
+            <button
+                type="submit"
+                class="btn btn-glow"
+            >
+
+                <span class="en-only">
+                    Send Request
+                </span>
+
+                <span class="ar-only">
+                    إرسال الطلب
+                </span>
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<div
+    class="floating-btn"
+    id="quoteFloatBtn"
+>
+
+    <i class="fas fa-comment-dollar"></i>
+
+    <span class="en-only">
+        Quick Quote
+    </span>
+
+    <span class="ar-only">
+        عرض سريع
+    </span>
+
+</div>
+
+
+
+<div id="cartModal" class="modal">
+
+    <div class="modal-content glass-card">
+
+        <div class="modal-header">
+
+            <h2 class="en-only">
+                🛒 Your Cart
+            </h2>
+
+            <h2 class="ar-only">
+                🛒 سلة التسوق
+            </h2>
+
+            <span class="close-modal">
+                &times;
+            </span>
+
+        </div>
+
+        <div
+            id="cartItems"
+            class="cart-items"
+        ></div>
+
+        <div class="cart-summary">
+
+            <div class="cart-total">
+
+                <span class="en-only">
+                    Total:
+                </span>
+
+                <span class="ar-only">
+                    المجموع:
+                </span>
+
+                <span id="cartTotal">
+                    $0
+                </span>
+
+            </div>
+
+            <button
+                id="checkoutBtn"
+                class="btn btn-glow checkout-btn"
+            >
+
+                <span class="en-only">
+                    Proceed to Checkout
+                </span>
+
+                <span class="ar-only">
+                    متابعة الدفع
+                </span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div id="checkoutModal" class="modal">
+
+    <div class="modal-content glass-card">
+
+        <div class="modal-header">
+
+            <h2 class="en-only">
+                📋 Checkout
+            </h2>
+
+            <h2 class="ar-only">
+                📋 إتمام الشراء
+            </h2>
+
+            <span class="close-checkout">
+                &times;
+            </span>
+
+        </div>
+
+        <form id="checkoutForm">
+
+            <input
+                type="text"
+                id="checkoutName"
+                placeholder="Full Name / الاسم الكامل"
+                required
+            >
+
+            <input
+                type="email"
+                id="checkoutEmail"
+                placeholder="Email / البريد الإلكتروني"
+                required
+            >
+
+            <input
+                type="tel"
+                id="checkoutPhone"
+                placeholder="Phone Number / رقم الهاتف"
+                required
+            >
+
+            <textarea
+                id="checkoutAddress"
+                rows="2"
+                placeholder="Delivery Address / عنوان التوصيل"
+                required
+            ></textarea>
+
+            <div class="payment-methods-checkout">
+
+                <label class="payment-option">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="card"
+                        checked
+                    >
+
+                    <span class="en-only">
+                        Credit/Debit Card
+                    </span>
+
+                    <span class="ar-only">
+                        بطاقة ائتمان
+                    </span>
+
+                </label>
+
+                <label class="payment-option">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="paypal"
+                    >
+
+                    PayPal
+
+                </label>
+
+                <label class="payment-option">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="cod"
+                    >
+
+                    <span class="en-only">
+                        Cash on Delivery
+                    </span>
+
+                    <span class="ar-only">
+                        الدفع عند الاستلام
+                    </span>
+
+                </label>
+
+            </div>
+
+            <button
+                type="submit"
+                class="btn btn-glow"
+                style="width:100%;"
+            >
+
+                <span class="en-only">
+                    Place Order ✓
+                </span>
+
+                <span class="ar-only">
+                    تأكيد الطلب ✓
+                </span>
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<footer>
+
+    <p class="en-only">
+        © 2026 Home Decor —
+        Timeless Interiors |
+        Curtains, Sofas &
+        Restyling Experts
+    </p>
+
+    <p class="ar-only">
+        © 2026 هوم ديكور —
+        خبراء الستائر،
+        الأرائك وإعادة التشكيل
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
